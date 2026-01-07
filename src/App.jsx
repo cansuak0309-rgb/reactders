@@ -5,14 +5,21 @@ import './App.css'
 
 function App() {
 
-  const a = 5
-  const b = 10
+const check=false 
 
+// let not1=50
+// let not2=20
 
   return (
-    <div style={{backgroundColor:'red'}}>
-      {a * b}
-    </div>
+    //1.Konu
+    // <div style={{backgroundColor:'red'}}>
+    //   {a * b}
+    // </div>
+<div>
+  {check ? <h1>Başarılı</h1> : <h4>Başarısız</h4>
+  }
+</div>
+
   )
 }
 
